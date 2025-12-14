@@ -1,0 +1,135 @@
+body {
+    background-image: url("NUBG.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    color: black;
+}
+
+#main-content, .left-column, .right-column, 
+.about-text, #contact, footer, .navbar {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.navbar {
+    background: darkblue;
+    padding: 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-right: 6px;
+    padding: 10px;
+}
+
+.navbar a:hover {
+    color: #FADA5E;
+}
+
+/* LAYOUT */
+#main-content {
+    display: flex;
+    gap: 4px;
+    margin-top: 10px;
+    padding: 20px;
+    border-radius: 1px;
+}
+
+.left-column {
+    flex: 1;
+}
+
+.right-column {
+    flex: 3;
+}
+
+.profile-img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.name-title {
+    font-size: 25px;
+    font-weight: bold;
+    color: black;
+    line-height: 0;
+}
+
+.job-title {
+	line-height: 0.5;
+    color: black;
+}
+
+#contact p, #contact a {
+	line-height: 0;
+    font-size: 16px;
+    color: black;
+}
+
+#contact a:hover {
+    color: darkblue;
+}
+
+.about-text {
+    line-height: 1;
+    margin-top: 10px;
+    color: black;
+}
+
+.message-form input[type="text"] {
+    width: 10%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+}
+
+.message-form input[type="submit"] {
+    margin-top: 15px;
+    padding: 12px 20px;
+    border: none;
+    background: darkblue;
+    color: #FADA5E;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.message-form input[type="submit"]:hover {
+    background: darkslateblue;
+}
+
+footer {
+    background: darkblue;
+    color: #FADA5E;
+    padding: 15px;
+    text-align: center;
+}
+
+/* ===== LAB 3 ADDITIONS ===== */
+
+/* DARK MODE */
+.dark-mode {
+    background: black;
+    color: white;
+}
+
+.dark-mode .navbar,
+.dark-mode footer {
+    background: #111;
+}
+
+.dark-mode a {
+    color: #FADA5E;
+}
+
+/* BUTTON STYLING */
+button {
+    margin: 10px 0;
+    padding: 8px 12px;
+    cursor: pointer;
+}
